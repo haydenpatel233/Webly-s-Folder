@@ -1,0 +1,5 @@
+# Static site: no build step, files are served straight from the repository root.
+[build]
+  base = "."
+  publish = "."
+  command = ""
