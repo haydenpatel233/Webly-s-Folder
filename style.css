@@ -425,3 +425,8 @@ footer { background: #fff; }
   -webkit-text-fill-color: transparent;
   color: transparent;
 }
+
+/* Align prices ($200 / Extra $30) on the same baseline across cards */
+.stat-price { display: flex; flex-direction: column; }
+.stat-price p { margin-bottom: 1rem; }
+.stat-price strong { margin-top: auto; line-height: 1.1; }
